@@ -1,0 +1,213 @@
+
+/* HOTEL CARDS */
+
+.hotel-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.hotel-card {
+    background: #f8f5ed;
+    width: 300px;
+    border: 1px solid #dfc99f;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.hotel-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.hotel-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.hotel-card h3 {
+    color: #b58b45;
+    margin: 18px 10px 10px;
+}
+
+.hotel-card p {
+    padding: 0 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .hotel-card {
+        width: 100%;
+        max-width: 360px;
+    }
+}
+
+/* CREAM & GOLD BACKGROUND */
+
+body {
+    background: #f8f3e9;
+    color: #352b20;
+}
+
+.about {
+    background: #f8f3e9;
+}
+
+.section {
+    background: #f3ead9;
+}
+
+.hotel-card {
+    background: #fffdf8;
+    border: 1px solid #d8bd8b;
+    box-shadow: 0 5px 18px rgba(90, 65, 30, 0.08);
+}
+
+footer {
+    background: #30271e;
+    color: #ffffff;
+}
+
+.about h2,
+.section h2 {
+    color: #a77d37;
+}
+
+/* FLOATING WHATSAPP BUTTON */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: translateY(-4px);
+}
+
+/* SOCIAL MEDIA LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    background: #b58b45;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #30271e;
+}
+
+/* STICKY HOTEL HEADER */
+
+body {
+    padding-top: 0;
+}
+
+header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    background: #ffffff !important;
+}
+
+/* BOOKING FORM */
+
+.booking-form {
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background: #fffdf8;
+    border: 1px solid #d8bd8b;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8bd8b;
+    border-radius: 5px;
+    font-size: 15px;
+    background: white;
+}
+
+.booking-form label {
+    color: #8c682e;
+    font-weight: bold;
+}
+
+.booking-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+// Prevent selecting past booking dates
+
+const today = new Date().toISOString().split("T")[0];
+
+document.getElementById("checkIn").setAttribute("min", today);
+
+document.getElementById("checkIn").addEventListener("change", function() {
+    const selectedDate = this.value;
+
+    const checkOut = document.getElementById("checkOut");
+
+    checkOut.setAttribute("min", selectedDate);
+
+    if (checkOut.value && checkOut.value <= selectedDate) {
+        checkOut.value = "";
+    }
+});
+
+/* FACILITIES DESIGN */
+
+.facility-card {
+    padding: 30px 18px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.facility-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.facility-card h3 {
+    color: #a77d37;
+    margin-bottom: 12px;
+}

@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Himalaya Hotel & Family Restaurant in Kotli, Azad Kashmir.">
+
+    <title>Himalaya Hotel & Family Restaurant | Kotli</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* DIGITAL MENU */
+        .digital-menu {
+            background: #f8f5f0;
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .digital-menu h2 {
+            color: #8b2935;
+            margin-bottom: 10px;
+        }
+
+        .menu-intro {
+            margin-bottom: 30px;
+        }
+
+        .menu-pages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .menu-page {
+            background: white;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        .menu-page img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 7px;
+        }
+
+        .menu-page h3 {
+            color: #8b2935;
+            margin: 12px 0 5px;
+        }
+
+        .menu-page a {
+            display: inline-block;
+            margin: 8px 0;
+            color: #8b2935;
+            font-weight: bold;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 600px) {
+            .menu-pages {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        HIMALAYA
+        <span>HOTEL & FAMILY RESTAURANT</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#restaurant">Restaurant</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#booking" class="book-btn">Book Now</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>WELCOME TO HIMALAYA HOTEL</p>
+        <h1>Comfort, Luxury & Delicious Taste</h1>
+
+        <p>
+            Experience warm hospitality, comfortable accommodation
+            and delicious food at Himalaya Hotel & Family Restaurant,
+            Kotli, Azad Kashmir.
+        </p>
+
+        <a href="#booking" class="gold-btn">Explore & Book</a>
+        <a href="#menu" class="gold-btn">View Restaurant Menu</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>Welcome to Himalaya</h2>
+
+    <p>
+        Discover a welcoming place to stay and dine.
+        Himalaya Hotel & Family Restaurant aims to offer
+        comfort, quality service and memorable experiences
+        for guests and families.
+    </p>
+</section>
+
+<!-- ROOMS -->
+<section class="section" id="rooms">
+    <h2>Our Rooms</h2>
+
+    <p>
+        Explore our accommodation options and ask us
+        about room availability and prices.
+    </p>
+
+    <div class="hotel-cards">
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-02.png"
+                 alt="Himalaya Hotel bedroom">
+            <h3>Comfortable Rooms</h3>
+            <p>Relax in a welcoming environment.</p>
+        </div>
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-03.png"
+                 alt="Elegant hotel room">
+            <h3>Elegant Interiors</h3>
+            <p>Enjoy a pleasant and comfortable stay.</p>
+        </div>
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-05.png"
+                 alt="Hotel and restaurant facilities">
+            <h3>Guest Comfort</h3>
+            <p>Contact us for available room options.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FACILITIES -->
+<section class="section" id="facilities">
+    <h2>Our Facilities</h2>
+    <p>Comfort and convenience for our guests.</p>
+
+    <div class="hotel-cards">
+
+        <div class="hotel-card facility-card">
+            <div class="facility-icon">🛏️</div>
+            <h3>Comfortable Rooms</h3>
+            <p>Relax in a welcoming environment.</p>
+        </div>
+
+        <div class="hotel-card facility-card">
+            <div class="facility-icon">🍽️</div>
+            <h3>Family Restaurant</h3>
+            <p>Enjoy dining with your family.</p>
+        </div>
+
+        <div class="hotel-card facility-card">
+            <div class="facility-icon">🚗</div>
+            <h3>Parking</h3>
+            <p>Parking information available on request.</p>
+        </div>
+
+        <div class="hotel-card facility-card">
+            <div class="facility-icon">📶</div>
+            <h3>Wi-Fi</h3>
+            <p>Ask our team about Wi-Fi availability.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESTAURANT -->
+<section class="section" id="restaurant">
+    <h2>Family Restaurant</h2>
+
+    <p>
+        Enjoy delicious meals and a welcoming dining
+        experience with your family.
+    </p>
+
+    <div class="hotel-cards">
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-05.png"
+                 alt="Himalaya restaurant interior">
+            <h3>Family Dining</h3>
+            <p>A welcoming dining experience.</p>
+        </div>
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-06.png"
+                 alt="Restaurant dining area">
+            <h3>Restaurant Dining</h3>
+            <p>Enjoy meals with family and friends.</p>
+        </div>
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-07.png"
+                 alt="Himalaya food platter">
+            <h3>Delicious Food</h3>
+            <p>Explore our restaurant menu below.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DIGITAL MENU -->
+<section class="digital-menu" id="menu">
+
+    <h2>Our Restaurant Menu</h2>
+
+    <p class="menu-intro">
+        Explore the food and drinks menu of
+        Himalaya Hotel & Family Restaurant.
+        Menu prices are displayed as shown in our menu.
+    </p>
+
+    <div class="menu-pages">
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-10.png"
+                 alt="Himalaya menu page 1: Breakfast and Soups">
+            <h3>Breakfast & Soups</h3>
+            <a href="images/himalaya-page-10.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-11.png"
+                 alt="Himalaya menu page 2: Barbecue and Platters">
+            <h3>BBQ & Platters</h3>
+            <a href="images/himalaya-page-11.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-12.png"
+                 alt="Himalaya menu page 3: Roast, Karahi and Handi">
+            <h3>Roast, Karahi & Handi</h3>
+            <a href="images/himalaya-page-12.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-13.png"
+                 alt="Himalaya menu page 4: Pizzas, Burgers, Wraps and Pasta">
+            <h3>Pizza, Burgers & Pasta</h3>
+            <a href="images/himalaya-page-13.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-14.png"
+                 alt="Himalaya menu page 5: Appetizers, Margaritas, Ice Cream and Coffee">
+            <h3>Appetizers & Desserts</h3>
+            <a href="images/himalaya-page-14.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-15.png"
+                 alt="Himalaya menu page 6: Lassi and Milkshakes">
+            <h3>Lassi & Milkshakes</h3>
+            <a href="images/himalaya-page-15.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+        <div class="menu-page">
+            <img src="images/himalaya-page-16.png"
+                 alt="Himalaya menu page 7: Sweets, Drinks and Extras">
+            <h3>Sweets, Drinks & Extras</h3>
+            <a href="images/himalaya-page-16.png" target="_blank">
+                View Full Menu Page
+            </a>
+        </div>
+
+    </div>
+
+    <p style="margin-top:25px;">
+        For orders and menu enquiries, contact our restaurant.
+    </p>
+
+    <a href="https://wa.me/923405137629"
+       class="gold-btn" target="_blank">
+        Order / Enquire on WhatsApp
+    </a>
+
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+    <h2>Photo Gallery</h2>
+    <p>Discover our hotel and restaurant.</p>
+
+    <div class="hotel-cards">
+
+        <div class="hotel-card">
+            <img src="images/himalaya-page-01.png"
+                 alt="Himalaya Hotel building">
+            <h3>Hotel Exterior</h3>
+        </div>
+<div class="hotel-card">
+    <img src="images/himalaya-page-08.png"
+         alt="Strawberry Milkshakes">
+    <h3>Refreshing Drinks</h3>
+</div>
+
+        <div class="hotel-card">
+    <img src="images/himalaya-page-09.png"
+         alt="Pizza and Burger">
+    <h3>Our Food</h3>
+</div>
+
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section" id="booking">
+    <h2>Reserve Your Stay</h2>
+    <p>Plan your comfortable stay at Himalaya Hotel.</p>
+
+    <form id="bookingForm" class="booking-form">
+
+        <input type="text" id="guestName"
+               placeholder="Your Full Name" required>
+
+        <input type="tel" id="guestPhone"
+               placeholder="Your Phone Number" required>
+
+        <label>Check-in Date</label>
+        <input type="date" id="checkIn" required>
+
+        <label>Check-out Date</label>
+        <input type="date" id="checkOut" required>
+
+        <label>Number of Guests</label>
+
+        <select id="guests" required>
+            <option value="">Select Guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5+ Guests</option>
+        </select>
+
+        <button type="submit" class="gold-btn">
+            Send Booking Enquiry
+        </button>
+
+    </form>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <h3>Get in Touch</h3>
+
+    <p>📍 Kotli, Azad Kashmir, Pakistan</p>
+    <p>📞 0340 5137629</p>
+    <p>📞 0318 8159418</p>
+
+    <div class="social-links">
+
+        <a href="https://wa.me/923405137629" target="_blank">
+            WhatsApp 1
+        </a>
+
+        <a href="https://wa.me/923188159418" target="_blank">
+            WhatsApp 2
+        </a>
+
+        <a href="https://www.instagram.com/himalayahotelkotli/"
+           target="_blank">Instagram</a>
+
+        <a href="https://www.facebook.com/share/1Ya6pypTvM/"
+           target="_blank">Facebook</a>
+
+    </div>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Himalaya+Hotel+Kotli+Azad+Kashmir"
+       target="_blank" class="gold-btn">
+        Find Our Location
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>HIMALAYA HOTEL</h2>
+    <p>Hotel & Family Restaurant</p>
+    <p>📍 Kotli, Azad Kashmir, Pakistan</p>
+    <p>📞 0340 5137629 | 0318 8159418</p>
+
+    <div class="social-links">
+        <a href="https://www.instagram.com/himalayahotelkotli/"
+           target="_blank">Instagram</a>
+
+        <a href="https://www.facebook.com/share/1Ya6pypTvM/"
+           target="_blank">Facebook</a>
+    </div>
+
+    <p class="footer-credit">
+        Website Designed by <strong>UmarTech Studio</strong>
+    </p>
+
+    <p>© 2026 Himalaya Hotel. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+<a href="https://wa.me/923405137629"
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Contact on WhatsApp">
+   WhatsApp
+</a>
+
+</body>
+</html>
